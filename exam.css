@@ -11,3 +11,5 @@
 .quest-choice.selected .quest-letter{background:#c9e4b3;border-color:#272b29}
 .quest-banner{background:#d9eafa;border:1px solid #272b29;box-shadow:3px 3px 0 #272b29;border-radius:14px}
 @media(prefers-reduced-motion:reduce){.quest-choice{transition:none}.quest-choice:hover{transform:none}}
+
+.sandbox-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:#c9c1f2;border:1px solid #272b29;border-radius:12px;padding:10px 14px;margin-bottom:16px;font-size:12px}.manual-ok{background:#c9e4b3;padding:12px;border-radius:10px}.exam-timer.soon{background:#ffdb70;border-color:#a57c00}.exam-timer.urgent{background:#f5b0a3;color:#8b241a}.exam-timer.last-ten{animation:pulse-clock .8s ease infinite alternate}@keyframes pulse-clock{to{transform:scale(1.05)}}@media(prefers-reduced-motion:reduce){.exam-timer.last-ten{animation:none}}
